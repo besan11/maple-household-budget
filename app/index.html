@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maple Household Budget — every dollar accounted for</title>
+<meta name="description" content="A working household budget site: dashboard, ledger, twelve budget envelopes, bills, savings goals and six-month reports for one household — all from its own ledger, no network, no account.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23234f39'/%3E%3Ctext x='16' y='23' font-size='18' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./boot.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/"><span class="brand-mark">M</span><span class="brand-text">Maple <strong>Household Budget</strong></span></a>
+    <nav id="nav" aria-label="Site sections">
+      <a href="#/">Dashboard</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/budget">Budget</a>
+      <a href="#/bills">Bills</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/reports">Reports</a>
+      <a href="#/about">About</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="wrap" aria-live="polite">
+  <noscript><p class="alert">Maple Household Budget needs JavaScript to add up the ledger. Enable it and reload — the site still makes no network request.</p></noscript>
+  <p class="loading">Adding up the ledger…</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Maple Household Budget</strong> — the budget site for one household, built from its own ledger. No network requests, no trackers, no account, no bank connection. Your edits stay in your browser.</p>
+    <p><a href="#/about">How the numbers are made</a> · <a href="#/transactions">Open the ledger</a> · <a href="#/reports">Six-month reports</a></p>
+  </div>
+</footer>
+</body>
+</html>
